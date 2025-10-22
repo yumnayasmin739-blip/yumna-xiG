@@ -1,0 +1,285 @@
+body {
+    margin: 0;
+    font-family: arial, sans-serif;
+}
+header {
+    background:#0d47a1;
+    color:white;
+    padding: 15px;
+    text-align: center;
+}
+nav {
+    background: #1565c0;
+    padding: 10px;
+    text-align: center;
+}
+nav a{
+    color:  white;
+    padding:10px;
+    text-decoration: none;
+    margin:  0 10px;
+}
+nav a:hover {
+    color:yellow;
+}
+
+/*hero section */
+.hero {
+    height: 70vh;
+    background:url('foto 1.jpg') no-repeat center/cover;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin:0;
+    padding:0;
+}
+.hero h1 { 
+    font-size: 40px;
+    margin: 0;
+    color:white;
+}
+.hero p {
+    font-size: 20px;
+    color:white;
+}
+.hero button {
+    margin-top:15px;
+    padding: 10px 20px;
+    border: none;
+    background:yellow;
+    color:#0d47a1;
+    font-weight:bold;
+    cursor: pointer;
+    border-radius:5px;
+}
+.hero button:hover {
+    background: orange;
+    color: white;
+}
+/*konten */
+main {
+    padding: 20px;
+    text-align: center;
+}
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Hero Section */
+ .tentang {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ max-width: 900px;
+ margin: auto;
+background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+    .gambar {
+        flex: 1;
+    }
+    
+    .gambar img { width: 100%; height: auto;
+    display: block;
+    }
+    
+.teks {
+     flex: 1; 
+    padding: 30px;
+    }
+.teks h2 {
+    margin-top: 0; 
+    font-size: 28px; 
+    color: #333; 
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2); 
+    }
+.teks p {
+    font-size: 16px; 
+    color: #555; 
+    Line-height: 1.6; 
+}
+
+ main {
+     flex:1;
+     padding: 20px;
+     text-align: center;
+ }
+ 
+footer { 
+    background: #0d47a1; 
+    color: white; 
+    text-align: center; 
+    padding: 10px; 
+    margin-top: 20px; 
+}
+
+@media (max-width: 768px) {
+}
+
+.tentang { 
+    flex-direction: column; 
+}
+
+.gambar img { 
+    border-bottom: 1px solid #eee;
+}
+/* Hero section */
+h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
+} 
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 18px;
+    color: #1565c0;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Hero section */
+.container {
+    display: flex;
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+/* Kolom Kiri */
+.kiri {
+    flex: 1;
+    padding: 30px;
+    border-right: 1px solid #eee;
+}
+
+.kiri h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.sosmed a {
+    display: block;
+    margin: 10px 0;
+    color: #555;
+    text-decoration: none;
+}
+
+.sosmed a:hover {
+    color: #007BFF;
+}
+
+/* Kolom Kanan */
+.Kanan {
+    flex: 0;
+    padding: 30px;
+}
+
+.kanan h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+Label {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input, textarea {
+    margin-top: 5px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    background: #007BFF;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    border: none;
+    background: #077BFF;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+
+/* Konten */
+main {
+    padding: 20px;
+    text-align: center;
+}
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+/* Responsif HP */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .kiri {
+        border-right: none;
+        border-bottom: 1px solid #eee;
+    }
+}
+}
